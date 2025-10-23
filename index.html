@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mecânica Clássica II - Visualizações Interativas</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Mecânica Clássica II</h1>
+            <p class="subtitle">Visualizações e Interpretações</p>
+            <p class="author">Prof. Esdras S. Santos - 2025.2</p>
+        </div>
+    </header>
+
+    <nav id="navbar">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="#questao1">Q1</a></li>
+                <li><a href="#questao2">Q2</a></li>
+                <li><a href="#questao3">Q3</a></li>
+                <li><a href="#questao4">Q4</a></li>
+                <li><a href="#questao5">Q5</a></li>
+                <li><a href="#questao6">Q6</a></li>
+                <li><a href="#questao7">Q7</a></li>
+                <li><a href="#questao8">Q8</a></li>
+                <li><a href="#questao9">Q9</a></li>
+                <li><a href="#questao10">Q10</a></li>
+                <li><a href="#questao11">Q11</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Questão 1 -->
+        <section id="questao1" class="questao">
+            <h2>Questão 1: Cônicas no Problema de Kepler</h2>
+
+            <div class="enunciado">
+                <h3>Enunciado</h3>
+                <p>A órbita de uma partícula sob força central atrativa proporcional a \(1/r^2\) (problema de Kepler) é dada por:</p>
+                <div class="formula">
+                    \[\frac{\alpha}{r} = 1 + \epsilon\cos\theta\]
+                </div>
+                <p>onde \(\alpha\) é constante, \(\epsilon\) a excentricidade e \(\theta\) o ângulo de órbita planar.</p>
+                <p>Mostrar que esta equação representa:</p>
+                <ul>
+                    <li>(a) Um círculo, se \(\epsilon = 0\)</li>
+                    <li>(b) Uma parábola, se \(\epsilon = 1\)</li>
+                    <li>(c) Uma hipérbole, se \(\epsilon > 1\)</li>
+                    <li>(d) Uma elipse, se \(\epsilon < 1\)</li>
+                </ul>
+            </div>
+
+            <div class="animacao">
+                <img src="questao1_orbitas_kepler.gif" alt="Animação: Cônicas no Problema de Kepler">
+            </div>
+
+            <div class="interpretacao">
+                <h3>Interpretação Visual</h3>
+                <p>A excentricidade \(\epsilon\) determina completamente a forma da trajetória orbital:</p>
+
+                <div class="conceitos">
+                    <div class="conceito">
+                        <h4>Círculo (\(\epsilon=0\))</h4>
+                        <p>Órbita perfeitamente simétrica, distância constante ao foco</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Elipse (\(0<\epsilon<1\))</h4>
+                        <p>Órbita fechada com um ponto mais próximo (perigeu) e um mais distante (apogeu)</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Parábola (\(\epsilon=1\))</h4>
+                        <p>Trajetória de escape limite - objeto nunca retorna mas velocidade tende a zero no infinito</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Hipérbole (\(\epsilon>1\))</h4>
+                        <p>Trajetória aberta de escape - objeto vem de longe, contorna o centro de força e vai embora</p>
+                    </div>
+                </div>
+
+                <p class="destaque">A animação mostra os quatro casos simultaneamente, com partículas percorrendo cada tipo de órbita.</p>
+            </div>
+        </section>
+
+        <!-- Questão 2 -->
+        <section id="questao2" class="questao">
+            <h2>Questão 2: Propriedades Geométricas da Elipse</h2>
+
+            <div class="enunciado">
+                <h3>Enunciado</h3>
+                <p>Para o problema de Kepler com órbita elíptica (\(\epsilon < 1\)), mostrar as relações:</p>
+                <ul>
+                    <li>(a) \(a = \frac{k}{2|E|}\) (semieixo maior)</li>
+                    <li>(b) \(b = \sqrt{\frac{\ell^2}{2\mu|E|}}\) (semieixo menor)</li>
+                    <li>(c) \(x_0 = a\epsilon\) (distância do foco ao centro)</li>
+                </ul>
+            </div>
+
+            <div class="animacao">
+                <img src="questao2_propriedades_elipse.gif" alt="Animação: Propriedades Geométricas da Elipse">
+            </div>
+
+            <div class="interpretacao">
+                <h3>Interpretação Visual</h3>
+                <p>A elipse possui elementos geométricos fundamentais:</p>
+
+                <div class="conceitos">
+                    <div class="conceito">
+                        <h4>Semieixo maior (\(a\))</h4>
+                        <p>Metade da maior dimensão da elipse, relacionado à energia total</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Semieixo menor (\(b\))</h4>
+                        <p>Metade da menor dimensão, relacionado ao momento angular</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Focos</h4>
+                        <p>O Sol (ou centro de força) está em um dos focos, não no centro geométrico</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Distância focal (\(x_0\))</h4>
+                        <p>Quanto mais excêntrica a elipse, mais afastado está o foco do centro</p>
+                    </div>
+                </div>
+
+                <p class="destaque">A animação destaca estes elementos com linhas pontilhadas e mostra o satélite percorrendo a órbita, mais rápido próximo ao foco (2ª Lei de Kepler).</p>
+            </div>
+        </section>
+
+        <!-- Questão 3 -->
+        <section id="questao3" class="questao">
+            <h2>Questão 3: Órbita Circular Pelo Centro de Força</h2>
+
+            <div class="enunciado">
+                <h3>Enunciado</h3>
+                <p>Uma partícula de massa \(\mu\) e momento angular \(\ell\) move-se em órbita <strong>circular de raio \(R\) que passa pelo centro de força</strong>. Mostrar que:</p>
+                <ul>
+                    <li>(a) A lei de força é \(F(r) = -\frac{8\ell^2R^3}{\mu r^5}\)</li>
+                    <li>(b) A energia total é nula</li>
+                    <li>(c) O período é \(\tau = 2\pi\mu R^2/\ell\)</li>
+                </ul>
+            </div>
+
+            <div class="animacao">
+                <img src="questao3_orbita_circular.gif" alt="Animação: Órbita Circular Pelo Centro de Força">
+            </div>
+
+            <div class="interpretacao">
+                <h3>Interpretação Visual</h3>
+                <p>Este é um caso <strong>muito especial</strong> e não intuitivo:</p>
+
+                <div class="conceitos">
+                    <div class="conceito alerta">
+                        <h4>Configuração Especial</h4>
+                        <ul>
+                            <li>O círculo <strong>não está centrado</strong> no centro de força</li>
+                            <li>O centro de força está <strong>na borda</strong> do círculo</li>
+                            <li>A partícula <strong>passa pelo centro de força</strong> durante a órbita</li>
+                            <li>A distância \(r\) varia de 0 (no centro) até \(2R\) (ponto oposto)</li>
+                        </ul>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Lei de Força Específica</h4>
+                        <p>Este tipo de órbita requer uma lei de força muito específica: \(F \propto r^{-5}\)</p>
+                        <p>Completamente diferente da lei gravitacional \(F \propto r^{-2}\)</p>
+                    </div>
+                </div>
+
+                <p class="destaque">A animação mostra o círculo com o centro de força (estrela vermelha) na sua borda, e a partícula percorrendo a trajetória circular.</p>
+            </div>
+        </section>
+
+        <!-- Questão 4 -->
+        <section id="questao4" class="questao">
+            <h2>Questão 4: Satélite da Terra</h2>
+
+            <div class="enunciado">
+                <h3>Enunciado</h3>
+                <p>Um satélite tem perigeu de 300 km e apogeu de 3500 km acima da superfície terrestre. Determinar sua distância acima da superfície quando está a:</p>
+                <ul>
+                    <li>(a) 60° do perigeu</li>
+                    <li>(b) 90° do perigeu</li>
+                    <li>(c) Meia distância entre perigeu e apogeu</li>
+                    <li>(d) Calcular \(\epsilon\) e a razão de massas</li>
+                </ul>
+            </div>
+
+            <div class="animacao">
+                <img src="questao4_satelite_terra.gif" alt="Animação: Satélite da Terra">
+            </div>
+
+            <div class="interpretacao">
+                <h3>Interpretação Visual</h3>
+                <p>A órbita elíptica do satélite tem:</p>
+
+                <div class="conceitos">
+                    <div class="conceito">
+                        <h4>Perigeu</h4>
+                        <p>Ponto mais próximo da Terra (300 km de altitude)</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Apogeu</h4>
+                        <p>Ponto mais distante da Terra (3500 km de altitude)</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Terra no Foco</h4>
+                        <p>O centro da Terra está em um dos focos da elipse</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Velocidade Variável</h4>
+                        <p>O satélite se move mais rápido no perigeu (2ª Lei de Kepler)</p>
+                    </div>
+                </div>
+
+                <p class="destaque">A animação mostra a Terra (esfera azul), a órbita elíptica do satélite, e marca os pontos especiais: perigeu, apogeu, e as posições a 60° e 90°.</p>
+            </div>
+        </section>
+
+        <!-- Questão 5 -->
+        <section id="questao5" class="questao">
+            <h2>Questão 5: Velocidade no Perigeu</h2>
+
+            <div class="enunciado">
+                <h3>Enunciado</h3>
+                <p>Um satélite tem velocidade \(v_p\) no perigeu \(r_p\). Adotando \(R = r_p + R_T\), mostrar:</p>
+                <ul>
+                    <li>(a) Apogeu: \(r_A = \frac{R^2v_p^2}{2GM - Rv_p^2}\)</li>
+                    <li>(b) Velocidade no apogeu: \(v_A = \frac{2GM - Rv_p^2}{Rv_p}\)</li>
+                    <li>(c) Período: \(\tau = 2\pi GM\left(\frac{R}{2GM - Rv_p^2}\right)^{3/2}\)</li>
+                </ul>
+            </div>
+
+            <div class="animacao">
+                <img src="questao5_velocidade_perigeu.gif" alt="Animação: Velocidade no Perigeu">
+            </div>
+
+            <div class="interpretacao">
+                <h3>Interpretação Visual</h3>
+                <p>A velocidade inicial no perigeu determina completamente a órbita:</p>
+
+                <div class="conceitos">
+                    <div class="conceito">
+                        <h4>\(v_p < v_{circular}\)</h4>
+                        <p>Órbita "baixa" - apogeu menor que perigeu, pode colidir com a Terra</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>\(v_p = v_{circular}\)</h4>
+                        <p>Órbita circular perfeita - altitude constante</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>\(v_p > v_{circular}\)</h4>
+                        <p>Órbita "alta" - apogeu maior, elipse alongada</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>\(v_p = v_{escape}\)</h4>
+                        <p>Órbita parabólica - satélite escapa da Terra</p>
+                    </div>
+                </div>
+
+                <p class="destaque">A animação mostra três satélites partindo do mesmo perigeu com velocidades diferentes, ilustrando como cada um segue uma órbita distinta.</p>
+            </div>
+        </section>
+
+        <!-- Questão 6 -->
+        <section id="questao6" class="questao">
+            <h2>Questão 6: Velocidade Radial</h2>
+
+            <div class="enunciado">
+                <h3>Enunciado</h3>
+                <p>Um satélite move-se em órbita elíptica com período \(\tau\), excentricidade \(\epsilon\) e semieixo maior \(a\). Mostrar que a velocidade radial máxima é:</p>
+                <div class="formula">
+                    \[v_{r,max} = \frac{2\pi a\epsilon}{\tau\sqrt{1-\epsilon^2}}\]
+                </div>
+            </div>
+
+            <div class="animacao">
+                <img src="questao6_velocidade_radial.gif" alt="Animação: Velocidade Radial">
+            </div>
+
+            <div class="interpretacao">
+                <h3>Interpretação Visual</h3>
+                <p>A velocidade do satélite tem duas componentes:</p>
+
+                <div class="conceitos">
+                    <div class="conceito">
+                        <h4>Velocidade Tangencial</h4>
+                        <p>Sempre presente, perpendicular ao raio</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Velocidade Radial</h4>
+                        <p>Componente ao longo do raio, varia periodicamente</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Máxima Velocidade Radial</h4>
+                        <p>Ocorre nos extremos do semieixo menor</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Velocidade Radial Nula</h4>
+                        <p>No perigeu e apogeu (extremos do semieixo maior)</p>
+                    </div>
+                </div>
+
+                <p class="destaque">A animação mostra a órbita com um vetor velocidade radial (vermelho) que cresce e diminui, e um gráfico auxiliar mostrando \(v_r(\theta)\) ao longo da órbita.</p>
+            </div>
+        </section>
+
+        <!-- Questão 7 -->
+        <section id="questao7" class="questao">
+            <h2>Questão 7: Oscilador Harmônico Isotrópico</h2>
+
+            <div class="enunciado">
+                <h3>Enunciado</h3>
+                <p>Considere força central \(F(r) = kr\), onde \(k < 0\) ou \(k > 0\):</p>
+                <ul>
+                    <li>(a) Gráfico de \(V_{ef}\) vs \(r\) para \(k < 0\) e tipos de órbita</li>
+                    <li>(b) Gráfico de \(V_{ef}\) vs \(r\) para \(k > 0\) e tipo de órbita</li>
+                    <li>(c) Expressão da órbita e excentricidade</li>
+                    <li>(d) Verificar consistência</li>
+                </ul>
+            </div>
+
+            <div class="animacao">
+                <img src="questao7_forca_kr.gif" alt="Animação: Oscilador Harmônico Isotrópico">
+            </div>
+
+            <div class="interpretacao">
+                <h3>Interpretação Visual</h3>
+                <p>Força proporcional à distância (força de mola):</p>
+
+                <div class="conceitos">
+                    <div class="conceito">
+                        <h4>\(k > 0\) (repulsivo)</h4>
+                        <p>Órbitas são elipses centradas na origem (não no foco!)</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>\(k < 0\) (atrativo)</h4>
+                        <p>Sem órbitas estáveis - partícula espirala em direção ao centro</p>
+                    </div>
+
+                    <div class="conceito alerta">
+                        <h4>Diferença de Kepler</h4>
+                        <p>Aqui o centro de força está no <em>centro</em> da elipse, não no foco</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Movimento Harmônico 2D</h4>
+                        <p>Combinação de dois osciladores perpendiculares</p>
+                    </div>
+                </div>
+
+                <p class="destaque">A animação mostra dois painéis: à esquerda, trajetória espiral para \(k<0\); à direita, elipse para \(k>0\).</p>
+            </div>
+        </section>
+
+        <!-- Questão 8 -->
+        <section id="questao8" class="questao">
+            <h2>Questão 8: Colisão Gravitacional</h2>
+
+            <div class="enunciado">
+                <h3>Enunciado</h3>
+                <p>Duas partículas em órbitas circulares (período \(\tau\)) são subitamente paradas e deixadas cair uma em direção à outra. Mostrar que colidem em tempo \(\tau/(4\sqrt{2})\).</p>
+            </div>
+
+            <div class="animacao">
+                <img src="questao8_colisao.gif" alt="Animação: Colisão Gravitacional">
+            </div>
+
+            <div class="interpretacao">
+                <h3>Interpretação Visual</h3>
+                <p>O problema tem duas fases:</p>
+
+                <div class="conceitos">
+                    <div class="conceito">
+                        <h4>Fase 1 - Órbita Circular</h4>
+                        <p>As duas massas orbitam o centro de massa comum</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Fase 2 - Queda Livre</h4>
+                        <p>Paradas instantaneamente, caem uma em direção à outra sob atração gravitacional</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Tempo de Colisão</h4>
+                        <p>Relacionado ao período orbital original por fator \(1/(4\sqrt{2}) \approx 0.177\)</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Conservação</h4>
+                        <p>Centro de massa permanece fixo durante toda evolução</p>
+                    </div>
+                </div>
+
+                <p class="destaque">A animação mostra lado a lado: as partículas em órbita circular e depois a queda radial até a colisão.</p>
+            </div>
+        </section>
+
+        <!-- Questão 9 -->
+        <section id="questao9" class="questao">
+            <h2>Questão 9: Sistema Binário</h2>
+
+            <div class="enunciado">
+                <h3>Enunciado</h3>
+                <p>Dois corpos de massas \(m_1\) e \(m_2\) separados por distância \(d\) giram sobre o centro de massa comum. Mostrar que o período é:</p>
+                <div class="formula">
+                    \[\tau = \frac{2\pi d^{3/2}}{\sqrt{G(m_1+m_2)}}\]
+                </div>
+            </div>
+
+            <div class="animacao">
+                <img src="questao9_sistema_binario.gif" alt="Animação: Sistema Binário">
+            </div>
+
+            <div class="interpretacao">
+                <h3>Interpretação Visual</h3>
+                <p>Sistema de duas estrelas (ou planetas) orbitando:</p>
+
+                <div class="conceitos">
+                    <div class="conceito">
+                        <h4>Centro de Massa</h4>
+                        <p>Ponto fixo no espaço, não se move</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Órbitas Proporcionais</h4>
+                        <p>Massa maior tem órbita menor (raio \(\propto 1/m\))</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Sincronização</h4>
+                        <p>Ambas completam órbita no mesmo período</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Distância Fixa</h4>
+                        <p>A separação \(d\) entre as massas permanece constante</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Linha Conectora</h4>
+                        <p>Roda como um corpo rígido</p>
+                    </div>
+                </div>
+
+                <p class="destaque">A animação mostra duas massas (esferas azul e vermelha de tamanhos proporcionais) orbitando o centro de massa (ponto verde), conectadas por linha preta.</p>
+            </div>
+        </section>
+
+        <!-- Questão 10 -->
+        <section id="questao10" class="questao">
+            <h2>Questão 10: Impulso Radial em Satélite</h2>
+
+            <div class="enunciado">
+                <h3>Enunciado</h3>
+                <p>Um satélite em órbita circular (raio \(R\), velocidade \(v\)) recebe impulso radial de velocidade \(v\) para fora. Calcular:</p>
+                <ul>
+                    <li>(a) Nova energia e momento angular</li>
+                    <li>(b) Tipo de órbita resultante</li>
+                </ul>
+            </div>
+
+            <div class="animacao">
+                <img src="questao10_impulso_radial.gif" alt="Animação: Impulso Radial em Satélite">
+            </div>
+
+            <div class="interpretacao">
+                <h3>Interpretação Visual</h3>
+                <p>Manobra orbital por impulso:</p>
+
+                <div class="conceitos">
+                    <div class="conceito">
+                        <h4>Antes</h4>
+                        <p>Satélite em órbita circular estável</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Impulso</h4>
+                        <p>Foguete dispara radialmente para fora, adicionando velocidade \(v_r\)</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Depois</h4>
+                        <p>Órbita elíptica com perigeu no ponto do impulso</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Momento Angular</h4>
+                        <p>Não muda (impulso radial não tem componente tangencial)</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Energia</h4>
+                        <p>Aumenta devido à nova componente de velocidade</p>
+                    </div>
+                </div>
+
+                <p class="destaque">A animação mostra órbita circular inicial (verde tracejada), ponto de impulso (marcado com seta vermelha), e nova órbita elíptica (vermelha sólida).</p>
+            </div>
+        </section>
+
+        <!-- Questão 11 -->
+        <section id="questao11" class="questao">
+            <h2>Questão 11: Cometa Hiperbólico</h2>
+
+            <div class="enunciado">
+                <h3>Enunciado</h3>
+                <p>Terra em órbita circular, cometa em órbita hiperbólica com excentricidade \(\epsilon = 1.2\), periélio a \(0.3R_T\) do Sol. Mostrar que o tempo dentro da órbita terrestre é 73.3 dias.</p>
+            </div>
+
+            <div class="animacao">
+                <img src="questao11_cometa_hiperbolico.gif" alt="Animação: Cometa Hiperbólico">
+            </div>
+
+            <div class="interpretacao">
+                <h3>Interpretação Visual</h3>
+                <p>Cometa visitante cruzando o Sistema Solar:</p>
+
+                <div class="conceitos">
+                    <div class="conceito">
+                        <h4>Órbita da Terra</h4>
+                        <p>Circular, raio \(R_T = 1\) UA (azul)</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Órbita do Cometa</h4>
+                        <p>Hiperbólica, vem de longe e vai embora (vermelha)</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Periélio</h4>
+                        <p>Ponto de máxima aproximação do Sol (\(0.3R_T\))</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Cruzamentos</h4>
+                        <p>Dois pontos onde o cometa cruza a órbita terrestre</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Tempo de Trânsito</h4>
+                        <p>73.3 dias entre os dois cruzamentos</p>
+                    </div>
+
+                    <div class="conceito">
+                        <h4>Velocidade Variável</h4>
+                        <p>Muito rápido no periélio (perto do Sol), lento longe</p>
+                    </div>
+                </div>
+
+                <p class="destaque">A animação mostra Terra (azul) orbitando, cometa (vermelho) em trajetória hiperbólica, com marcação dos pontos de cruzamento (verdes). Texto indica quando cometa está "DENTRO" ou "FORA" da órbita terrestre.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 - Mecânica Clássica II - Prof. Esdras S. Santos</p>
+            <p class="small">Visualizações conceituais sem resoluções matemáticas detalhadas</p>
+        </div>
+    </footer>
+
+</body>
+</html>
